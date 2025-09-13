@@ -1,0 +1,23 @@
+{
+  "name": "gmail-email-retriever",
+  "version": "1.0.0",
+  "description": "A CLI tool to retrieve emails from Gmail using the Gmail API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "gmail-retriever": "./index.js"
+  },
+  "keywords": ["gmail", "email", "cli", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^132.0.0",
+    "dotenv": "^16.4.5",
+    "yargs": "^17.7.2",
+    "chalk": "^5.3.0"
+  }
+}
